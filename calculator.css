@@ -1,0 +1,58 @@
+.main{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+.calculator{
+    border: 2px solid gray;
+    width: 400px;
+    height: 530px;
+    border-radius: 10px;
+    background-color: black;
+}
+.h2{
+    text-align: center;
+    font-size: 21px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+.box input{
+    border: 2px solid black;
+    width: 390px;
+    height: 80px;
+    margin-left: 2px;
+    border-radius: 10px;
+    background-color: white;
+    font-size: 35px;
+}
+.input{
+    font-size: 35px;
+    text-align: end;
+}
+.box1,
+.box2,
+.box3,
+.box4,
+.box5{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 20px;
+}
+.box1 button,
+.box2 button,
+.box3 button,
+.box4 button,
+.box5 button{
+    width: 70px;
+    height: 60px;
+    border-radius: 10px;
+    font-size: 18px;
+}
+.box1 button,
+.box3 button,
+.box5 button{
+    background-color: aquamarine;
+    color: black;
+}
